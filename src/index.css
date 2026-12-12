@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    image-rendering: -moz-crisp-edges;
+    image-rendering: -webkit-crisp-edges;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Authentic retro pixel font classes */
+.font-pixel {
+  font-family: 'Pixelify Sans', 'VT323', monospace;
+}
+
+.font-timer {
+  font-family: 'VT323', 'Pixelify Sans', monospace;
+  letter-spacing: 2px;
+}
+
+/* Pixel art crispness */
+.pixel-crisp {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Warm Parchment Box styling */
+.parchment-slot {
+  background-color: rgba(230, 157, 106, 0.45);
+  border: 2px solid #733e2b;
+  box-shadow: inset 0 0 0 1px rgba(255, 230, 190, 0.25), 0 2px 4px rgba(60, 25, 15, 0.15);
+}
+
+/* In Dark Mode: softly lit under warm candlelight, readable and cozy */
+.dark .parchment-slot {
+  background-color: rgba(210, 140, 85, 0.32);
+  border-color: #612f1e;
+  box-shadow: inset 0 0 0 1px rgba(255, 210, 140, 0.2), 0 2px 4px rgba(20, 10, 5, 0.25);
+}
+
+/* Pixel Button styling matching the mockup's Start/Reset buttons */
+.pixel-pill-btn {
+  background-color: #e69d6a;
+  border: 2px solid #5d2e1d;
+  color: #3b180d;
+  box-shadow: inset 0 1px 0 rgba(255, 235, 210, 0.6), inset 0 -2px 0 #9f5431, 0 3px 0 #3a1c11;
+  transition: transform 0.05s ease, filter 0.15s ease, background-color 0.15s ease;
+}
+
+.pixel-pill-btn:hover {
+  background-color: #f0a976;
+  filter: drop-shadow(0 0 6px rgba(245, 180, 90, 0.6));
+  transform: translateY(-1px);
+}
+
+.pixel-pill-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 2px rgba(60, 20, 10, 0.4), 0 1px 0 #3a1c11;
+}
+
+/* Break mode buttons */
+.pixel-break-btn {
+  background-color: #db8e5c;
+  border: 2px solid #5d2e1d;
+  color: #3b180d;
+  box-shadow: inset 0 1px 0 rgba(255, 235, 210, 0.5), inset 0 -2px 0 #9f5431, 0 2px 0 #3a1c11;
+  transition: transform 0.05s ease, filter 0.15s ease;
+}
+
+.pixel-break-btn:hover {
+  background-color: #e89966;
+  filter: drop-shadow(0 0 6px rgba(245, 180, 90, 0.5));
+  transform: translateY(-1px);
+}
+
+.pixel-break-btn:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 2px rgba(60, 20, 10, 0.4), 0 1px 0 #3a1c11;
+}
+
+.pixel-break-btn.active {
+  background-color: #c9713b;
+  color: #fff4ea;
+  box-shadow: inset 0 2px 3px rgba(40, 15, 8, 0.6), 0 1px 0 #3a1c11;
+}
+
+/* Glow effects for timer digits */
+.timer-glow-day {
+  filter: drop-shadow(0 0 4px rgba(245, 180, 90, 0.3));
+}
+
+.timer-glow-active {
+  filter: drop-shadow(0 0 8px rgba(245, 180, 90, 0.5)) drop-shadow(0 0 16px rgba(245, 170, 70, 0.35));
+}
+
+.timer-glow-night {
+  filter: drop-shadow(0 0 10px rgba(255, 140, 40, 0.75)) drop-shadow(0 0 20px rgba(255, 100, 20, 0.45));
+}
