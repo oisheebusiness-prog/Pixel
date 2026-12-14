@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies from package-lock.json before building, so the build
+  # works even when node_modules isn't present in the build environment.
+  command = "npm install --no-audit --no-fund --include=dev && npm run build"
+  publish = "dist"
